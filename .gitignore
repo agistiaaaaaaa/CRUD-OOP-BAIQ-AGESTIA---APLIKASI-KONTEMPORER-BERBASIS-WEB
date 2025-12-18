@@ -1,0 +1,25 @@
+# PHP
+*.log
+*.cache
+.htaccess
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+
